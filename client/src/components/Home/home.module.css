@@ -1,0 +1,258 @@
+.home-page {
+  width: 100%;
+  min-height: 100vh;
+  font-family: "Poppins", Arial, sans-serif;
+  background: #ffffff;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow-x: hidden;
+}
+
+.hero {
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 6rem;
+  text-align: center;
+  padding: 0 1.5rem;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.hero-content {
+  /* background: #f5f5f5; */
+  border-radius: 18px;
+  padding: 3rem 2rem;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #e0e0e0;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  animation: floatIn 1.3s ease-in-out;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 0.8rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 1.8rem;
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+.explore-btn {
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(90deg, #ffb703, #ffd166);
+  border: none;
+  border-radius: 50px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: popIn 1.4s ease-in-out;
+}
+
+.explore-btn:hover {
+  transform: scale(1.08);
+  background: linear-gradient(90deg, #f4a300, #ffe27a);
+  box-shadow: 0 8px 20px rgba(255, 183, 3, 0.4);
+}
+
+.intro {
+  margin-top: 60px;
+  text-align: center;
+  padding-bottom: 30px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.intro h2 {
+  color: #000000;
+  font-size: 1.9rem;
+  margin-bottom: 15px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 2rem;
+  padding: 0 1.5rem;
+}
+
+/* Remove underline from feature links */
+.features a {
+  text-decoration: none;
+}
+
+.feature {
+  background: #fefefe;
+  border-radius: 15px;
+  padding: 1.2rem;
+  text-align: center;
+  width: 280px;
+  height: 180px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  color: #000000;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  animation: fadeInUp 1.6s ease-in-out;
+}
+
+.feature:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.feature h3 {
+  color: #ffb703;
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* 🦶 Footer */
+.footer-container {
+  width: 100%;
+  background-color: #f8f8f8;
+  color: #000;
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 70px;
+  border-top: 1px solid #ddd;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.footer-content p {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.dev-by {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  color: #000;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ffb703;
+  text-decoration: underline;
+}
+
+/* 🎞️ Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 📱 Responsive Design */
+@media screen and (max-width: 768px) {
+  .hero {
+    margin-top: 4rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .explore-btn {
+    font-size: 1rem;
+    padding: 10px 25px;
+  }
+
+  .intro h2 {
+    font-size: 1.5rem;
+  }
+
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .feature {
+    width: 85%;
+    height: auto;
+    padding: 1.5rem;
+  }
+
+  .feature h3 {
+    font-size: 1.3rem;
+  }
+
+  .feature p {
+    font-size: 0.95rem;
+  }
+
+  .footer-links a {
+    font-size: 0.85rem;
+  }
+}

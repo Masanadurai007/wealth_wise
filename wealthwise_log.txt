@@ -1,0 +1,77 @@
+💼 Internship Project Log File
+
+Project Title: Wealth Wise – Personal Finance Tracker
+Intern Name: Masana Durai
+GitHub Repository: https://github.com/Masanadurai007/wealth_wise
+
+Project Overview
+
+Wealth Wise is a personal finance tracking web application designed to help users efficiently manage their income, expenses, and savings. The application provides an intuitive dashboard that visualizes spending patterns and promotes better financial planning.
+
+The project was developed as part of my web development internship, where I worked on both the frontend and backend using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
+
+Technologies Used
+
+Frontend: React.js, Tailwind CSS
+
+Backend: Node.js, Express.js
+
+Database: MongoDB
+
+Authentication: JWT (JSON Web Token), bcrypt
+
+API Testing: Postman
+
+Version Control: GitHub
+
+Features Implemented
+
+User Authentication: Secure login and registration using JWT and bcrypt for password encryption.
+
+Dashboard: Displays real-time income, expenses, and savings summary.
+
+Expense Management: Add, edit, delete, and view transactions.
+
+Data Visualization: Charts and summaries for better financial insights.
+
+Responsive Design: Optimized UI for both desktop and mobile users.
+
+Secure API Integration: Seamless communication between frontend and backend using Axios.
+
+
+Development Process
+
+Project Setup: Initialized React app and Express server, configured MongoDB connection, and set up environment variables.
+
+Frontend Development: Designed UI components using Tailwind CSS, implemented routes using react-router-dom, and managed state effectively.
+
+Backend Development: Built RESTful APIs for user and transaction management, integrated with MongoDB, and implemented authentication.
+
+Testing & Debugging: Tested all endpoints using Postman, resolved CORS and API response issues, and optimized code for performance.
+
+Deployment & Version Control: Maintained version history using Git and pushed the final project to GitHub.
+
+
+Project Outcome
+
+Successfully developed a full-stack personal finance management application.
+
+Strengthened understanding of MERN stack architecture and API communication.
+
+Gained hands-on experience in frontend design, backend logic, and database management.
+
+
+Skills Acquired
+
+Full Stack Web Development (MERN Stack)
+
+RESTful API Development
+
+Authentication and Security
+
+Version Control and Collaboration with GitHub
+
+
+Conclusion
+
+The Wealth Wise project provided valuable practical experience in developing a real-world full-stack application. It enhanced my problem-solving abilities, strengthened my understanding of web technologies, and improved my ability to build secure and responsive web applications.
